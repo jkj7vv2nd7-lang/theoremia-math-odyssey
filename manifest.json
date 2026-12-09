@@ -1,0 +1,36 @@
+{
+  "name": "Theoremia: The Math Odyssey",
+  "short_name": "Theoremia",
+  "description": "Global mathematics adventure uniting 6 international curricula, textbook math rendering, parametric diagrams, 3D spatial labs, Applied STEM modeling, Live Arena, and the Grand Olympiad.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b1a",
+  "theme_color": "#fbbf24",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/android-adaptive-fg-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/app-store-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
